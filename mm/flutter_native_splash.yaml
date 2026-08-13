@@ -1,0 +1,8 @@
+flutter_native_splash:
+  color: "#29384D"
+  image: assets/image/sshplas.png
+
+  android_12:
+    image: assets/image/sshplas.png
+    color: "#29384D"
+
